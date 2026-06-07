@@ -4,7 +4,7 @@
 #include <sys/stat.h>
 #include <errno.h>
 #include "vec.h"
-#include "log.h"
+#include "../log.h"
 
 #define _HC_LOG_MODULE "VEC"
 

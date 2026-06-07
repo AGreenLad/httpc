@@ -1,8 +1,8 @@
 #ifndef __REQUEST_H
 #define __REQUEST_H
 
-#include "map.h"
-#include "vec.h"
+#include "util/map.h"
+#include "util/vec.h"
 
 typedef enum {
   HC_GET,

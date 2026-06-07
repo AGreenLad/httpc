@@ -4,7 +4,7 @@
 #include "socket.h"
 #include "response.h"
 #include "request.h"
-#include "vec.h"
+#include "util/vec.h"
 #include "log.h"
 
 #define _HC_LOG_MODULE "CONN"

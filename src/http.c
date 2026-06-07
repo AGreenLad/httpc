@@ -22,8 +22,8 @@ likely will not reflect how it should be used.
 
 #define TPOOL_WORKERS 24
 #define _HC_LOG_MODULE "SERVER"
-#define LOG_PATH "log/"
-#define LOG_NAME "httpc-log"
+#define LOG_PATH NULL
+#define LOG_NAME NULL
 
 // maybe use an arena for each request
 void handle_request(_hc_socket* clsock) {

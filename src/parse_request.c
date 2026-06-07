@@ -2,7 +2,7 @@
 #include <string.h>
 #include <ctype.h>
 #include "request.h"
-#include "vec.h"
+#include "util/vec.h"
 
 typedef struct hc_lexer {
   char* dat;

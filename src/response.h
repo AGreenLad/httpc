@@ -1,8 +1,8 @@
 #ifndef __RESPONSE_H
 #define __RESPONSE_H
 
-#include "map.h"
-#include "vec.h"
+#include "util/map.h"
+#include "util/vec.h"
 #include "socket.h"
 
 typedef struct _hc_res {

@@ -1,7 +1,7 @@
 #ifndef __HC_SOCKET_H
 #define __HC_SOCKET_H
 
-#include "vec.h"
+#include "util/vec.h"
 #include <poll.h>
 #include <sys/types.h>
 #include <sys/socket.h>

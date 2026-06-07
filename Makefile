@@ -1,12 +1,12 @@
+# todo switch to cmake
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -Iinclude -g
+CFLAGS = -Wall -Wextra -Werror -g
 SRC_DIR = ./src
 OBJ_DIR = ./obj
 TARGET = bin/debug/http
 # todo improve this
-SRC_NAMES = request.c connection.c map.c http.c socket.c vec.c response.c parse_request.c tpool.c log.c
-SRCS = $(SRC_NAMES:%.c=$(SRC_DIR)/%.c)
-OBJS = $(SRC_NAMES:%.c=$(OBJ_DIR)/%.o)
+SRCS = $(shell find . -name *.c)
+OBJS = $(SRCS:%.c=$(OBJ_DIR)/%.o)
 
 all: $(TARGET)
 

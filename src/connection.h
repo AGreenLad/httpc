@@ -3,7 +3,7 @@
 #include "socket.h"
 #include "response.h"
 #include "request.h"
-#include "vec.h"
+#include "util/vec.h"
 
 // abstraction of connection for library end-user
 typedef struct httpc_conn {
