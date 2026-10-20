@@ -17,7 +17,7 @@ hc_vec hc_vec_new() {
 void hc_vec_init(hc_vec* buf) {
   buf->length = 0;
   buf->capacity = 64;
-  buf->data = calloc(sizeof(uint8_t), 64);
+  buf->data = calloc(64, sizeof(uint8_t));
 }
 
 void hc_vec_clear(hc_vec* buf) {
@@ -107,7 +107,7 @@ int hc_vec_concat_str(hc_vec* buf, const char* str) {
 }
 
 char* hc_vec_to_str(hc_vec buf) {
-  char* str = calloc(sizeof(char), buf.length + 1);
+  char* str = calloc(buf.length + 1, sizeof(char));
   memcpy(str, buf.data, buf.length);
   str[buf.length] = 0;
   return str;

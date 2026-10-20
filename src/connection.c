@@ -50,7 +50,7 @@ int httpc_writef(httpc_conn* conn, int code, const char* content_type, const cha
 
 int httpc_file(httpc_conn* conn, int code, const char* content_type, const char* path, const char* prefix) {
   size_t filename_len = strlen(path) + strlen(prefix) + 1;
-  char* filename = calloc(sizeof(char), filename_len);
+  char* filename = calloc(filename_len, sizeof(char));
   snprintf(filename, filename_len, "%s%s", prefix, path);
 
   int res = _hc_res_file(&(conn->res), code, filename, content_type);
